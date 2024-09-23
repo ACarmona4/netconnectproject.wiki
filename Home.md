@@ -1,10 +1,10 @@
-#Entregas
+# Entregas
 
-1. [Entrega 1: prueba concepto](./entrega1)
+  1. [Entrega 1: prueba concepto](./entrega1)
 
-2. [Entrega 2: arquitectura](./entrega2)
+  2. [Entrega 2: arquitectura](./entrega2)
 
 
-#Retrospective
+# Retrospective
 
-I. [Retrospectiva 1 - 25/08/2024](./retrospectiva1)
+  I. [Retrospectiva 1 - 25/08/2024](./retrospectiva1)
