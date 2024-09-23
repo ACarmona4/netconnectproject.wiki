@@ -1,5 +1,3 @@
-Welcome to the netconnectproject wiki! Here you can find all de documentation about the project.
-
 #Entregas
 
 1. [Entrega 1: prueba concepto](./entrega1)
