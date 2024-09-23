@@ -1,4 +1,4 @@
-# Retrospective Sprint 1 - 25/08/2024
+# Retrospectiva Iteración 1 - 25/08/2024
 ## ¿Que debemos continuar haciendo?
 
 En esta sprint, como equipo, queremos seguir manteniendo una buena comunicación, ya que nos ha permitido comprender mejor el estado actual del proyecto y responder a cualquier problema que pueda surgir. De igual manera, como equipo, hemos notado que investigar antes de desarrollar nos permite tener un código más limpio y comprensible para todos los desarrolladores. Finalmente, queremos mantener el flujo de trabajo de primero trabajar en la documentación y, basándonos en eso, comenzar a programar las nuevas funcionalidades.
